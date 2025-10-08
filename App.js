@@ -1,20 +1,31 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+// dependencias
+import { StyleSheet, Text, View, Button, Alert } from 'react-native';
 
+
+// logica
 export default function App() {
+
+  function saludar() {
+    Alert.alert('Info', 'Hola Mundo');
+  }
+
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+    <View style={styles.container} >
+      <Text>¡Hola Mundo!</Text>
+      
+      <Button title='Click' 
+        color="#9513a1ff"
+        onPress={saludar} />
     </View>
   );
 }
 
+// estilos
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
+    backgroundColor: "f4f4f4",
+    alignItems: "center",
+    marginTop: 10
+  }
 });
